@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Quiz Result</title>
+
+<link rel="stylesheet" href="result.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="overlay"></div>
+
+<div class="result-card">
+
+<img src="assets/logo.png" class="logo">
+
+<h1>🎉 Congratulations!</h1>
+
+<h2 id="playerName"></h2>
+
+<h3>Your Score</h3>
+
+<div class="score-box">
+
+<span id="score"></span> / 50
+
+</div>
+
+<div id="message" class="message"></div>
+
+<div class="buttons">
+
+<button onclick="playAgain()">
+
+🔄 Play Again
+
+</button>
+
+<button onclick="goLeaderboard()">
+
+🏆 Leaderboard
+
+</button>
+
+</div>
+
+</div>
+
+<script src="result.js"></script>
+
+</body>
+
+</html>

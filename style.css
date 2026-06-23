@@ -1,7 +1,384 @@
-body{font-family:Arial;background:#eef5ff;display:flex;justify-content:center;align-items:center;height:100vh;margin:0}
-.card{background:#fff;padding:24px;border-radius:14px;box-shadow:0 8px 20px rgba(0,0,0,.2);width:700px}
-.hidden{display:none} input,button{padding:12px;font-size:18px}
-input{width:96%;margin:10px 0} button{background:#0b5ed7;color:#fff;border:0;border-radius:8px;cursor:pointer}
-.option{display:block;width:100%;margin:10px 0}.row{display:flex;justify-content:space-between}
-.bar{height:10px;background:#ddd;border-radius:8px}.bar div{height:10px;background:#0b5ed7;width:0%;border-radius:8px}
-table{width:100%;border-collapse:collapse}td,th{border:1px solid #ccc;padding:8px;text-align:center}
+/* ==========================================
+   NIRANKARI KNOWLEDGE QUEST 2026
+   Premium CSS
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:
+    linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url("assets/background.png");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+
+    overflow:hidden;
+
+}
+
+/* Dark Overlay */
+
+.overlay{
+
+    position:fixed;
+    inset:0;
+
+    background:rgba(0,0,0,.25);
+
+    z-index:0;
+
+}
+
+/* Main Container */
+
+.container{
+    position:relative;
+
+    width:90%;
+    max-width:1400px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    gap:60px;
+
+    z-index:2;
+}
+
+/* LEFT */
+.left{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:flex-start;
+
+    align-items:flex-end;
+
+}
+
+.child{
+
+    width:420px;
+
+    max-width:100%;
+
+    animation:float 3s ease-in-out infinite;
+
+    filter:drop-shadow(0 20px 40px rgba(0,0,0,.45));
+
+}
+
+/* Floating Animation */
+
+@keyframes float{
+
+0%{
+
+transform:translateY(0px);
+
+}
+
+50%{
+
+transform:translateY(-15px);
+
+}
+
+100%{
+
+transform:translateY(0px);
+
+}
+
+}
+
+/* Glass Card */
+
+.card{
+
+    width:550px;
+
+    margin-left:auto;
+
+    padding:45px;
+
+    border-radius:25px;
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(18px);
+
+    -webkit-backdrop-filter:blur(18px);
+
+    border:2px solid rgba(255,255,255,.25);
+
+    box-shadow:0 15px 40px rgba(0,0,0,.45);
+
+    color:white;
+
+    animation:fade 1s ease;
+
+}
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+
+transform:translateY(30px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+/* ==========================
+   Mission Logo
+========================== */
+
+.title{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    margin-bottom:20px;
+
+}
+
+.mission-logo{
+
+    width:80px;      /* Change this to 60px, 90px, 100px if needed */
+
+    height:auto;
+
+    object-fit:contain;
+
+    animation:logoFloat 3s ease-in-out infinite;
+
+    filter:drop-shadow(0 0 12px rgba(255,255,255,.6));
+
+}
+
+@keyframes logoFloat{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-6px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+/* Titles */
+
+.card h1{
+
+    font-size:42px;
+
+    color:#FFD700;
+
+    margin:0;
+
+    line-height:1.2;
+
+}
+
+.card h2{
+
+    font-size:30px;
+
+    margin-bottom:15px;
+
+}
+
+.tagline{
+
+    font-size:26px;
+
+    color:#fff;
+
+    margin-bottom:20px;
+
+}
+
+.description{
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    margin-bottom:25px;
+
+}
+
+/* Input */
+
+input{
+
+    width:100%;
+
+    padding:16px;
+
+    font-size:18px;
+
+    border:none;
+
+    border-radius:12px;
+
+    outline:none;
+
+    margin-bottom:20px;
+
+}
+
+/* Button */
+
+button{
+
+    width:100%;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-size:22px;
+
+    font-weight:700;
+
+    background:#FFD700;
+
+    color:#000;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    transform:scale(1.04);
+
+    box-shadow:0 0 25px #FFD700;
+
+}
+
+/* Feature Text */
+
+.features{
+
+    margin-top:25px;
+
+    font-size:18px;
+
+    line-height:2;
+
+}
+
+/* Footer */
+
+footer{
+
+    position:absolute;
+
+    bottom:20px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    color:rgb(92, 179, 236);
+
+    text-align:center;
+
+    font-size:30px;
+
+    font-weight:500;
+
+    z-index:5;
+
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+.container{
+
+flex-direction:column;
+
+padding:20px;
+
+}
+
+.child{
+
+width:250px;
+
+margin-bottom:25px;
+
+}
+
+.card{
+
+width:100%;
+
+padding:25px;
+
+}
+
+.card h1{
+
+font-size:30px;
+
+}
+
+.card h2{
+
+font-size:22px;
+
+}
+
+}
+

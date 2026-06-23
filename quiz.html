@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nirankari Knowledge Quest 2026</title>
+
+    <link rel="stylesheet" href="quiz.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="overlay"></div>
+
+<div class="quiz-container">
+
+    <div class="header">
+
+        <div class="logo-title">
+
+            <img src="assets/logo.png" class="logo">
+
+            <h1>Nirankari Knowledge Quest 2026</h1>
+
+        </div>
+
+        <div class="score">
+
+            Score :
+            <span id="score">0</span>
+
+        </div>
+
+    </div>
+
+    <div class="progress-area">
+
+        <p>
+
+            Question
+            <span id="currentQuestion">1</span>
+            /
+            <span id="totalQuestions">5</span>
+
+        </p>
+
+        <div class="progress-bar">
+
+            <div id="progress"></div>
+
+        </div>
+
+    </div>
+
+    <div class="timer-box">
+
+        <div class="timer-circle">
+
+            <span id="timer">15</span>
+
+        </div>
+
+    </div>
+
+    <div class="question-box">
+
+        <h2 id="question">
+
+            Question will appear here
+
+        </h2>
+
+    </div>
+
+    <div class="options" id="options">
+
+    </div>
+
+</div>
+
+<script src="questions.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

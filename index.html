@@ -1,28 +1,114 @@
 <!DOCTYPE html>
-<html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Nirankari Quiz</title><link rel="stylesheet" href="style.css"></head>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nirankari Knowledge Quest 2026</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
 <body>
-<div class="card" id="start">
-<h1>Nirankari Quiz</h1>
-<input id="name" placeholder="Enter your name">
-<button onclick="startQuiz()">Start Quiz</button>
+
+    <!-- Background Overlay -->
+    <div class="overlay"></div>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <!-- Left Side -->
+        <div class="left">
+
+            
+                 
+            
+
+        </div>
+
+        <!-- Right Side -->
+        <div class="card">
+
+            <div class="title">
+    <img src="assets/logo.png" alt="Mission Logo" class="mission-logo">
+    <h1>Sant Nirankari Mission</h1>
 </div>
 
-<div class="card hidden" id="quiz">
-<div class="row"><span id="qno"></span><span>⏱ <span id="timer">15</span>s</span></div>
-<div class="bar"><div id="fill"></div></div>
-<h2 id="question"></h2>
-<div id="options"></div>
-</div>
+            <h2>Knowledge Quest 2026</h2>
 
-<div class="card hidden" id="result">
-<h1>Quiz Completed</h1>
-<h2 id="greet"></h2>
-<h3 id="score"></h3>
-<h2>Leaderboard</h2>
-<table><thead><tr><th>Rank</th><th>Name</th><th>Score</th><th>Time(s)</th></tr></thead><tbody id="board"></tbody></table>
-<button onclick="location.reload()">Play Again</button>
-</div>
-<script src="questions.js"></script>
-<script src="script.js"></script>
-</body></html>
+            <p class="tagline">
+                🙏 Dhan Nirankar 🙏
+            </p>
+
+            <p class="description">
+                Test your knowledge about Sant Nirankari Mission.
+                <br>
+                Learn • Inspire • Grow
+            </p>
+
+            <input
+                type="text"
+                id="playerName"
+                placeholder="Enter Your Name">
+
+            <button onclick="startQuiz()">
+                Start Quiz
+            </button>
+
+            <div class="features">
+
+                ⏱️ 15 Seconds Per Question
+
+                <br>
+
+                🏆 Live Leaderboard
+
+                <br>
+
+                🌐 Works Offline
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+
+        Sant Nirankari Satsang Bhawan
+        <br>
+        Titagarh
+
+    </footer>
+
+    <script>
+
+        function startQuiz(){
+
+            let name = document.getElementById("playerName").value.trim();
+
+            if(name===""){
+
+                alert("Please enter your name.");
+
+                return;
+
+            }
+
+            localStorage.setItem("playerName",name);
+
+            window.location.href="quiz.html";
+
+        }
+
+    </script>
+
+</body>
+
+</html>
